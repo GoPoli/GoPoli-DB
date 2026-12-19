@@ -2,9 +2,9 @@ name: Deploy to Production
 
 on:
   workflow_run:
-    workflows: [ "Publish Package to GHCR" ]
-    types: [ completed ]
-    branches: [ "main" ]
+    workflows: ["Publish Package to GHCR"]
+    types: [completed]
+    branches: ["main"]
   workflow_dispatch:
 
 permissions:
